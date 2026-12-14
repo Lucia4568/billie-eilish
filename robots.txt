@@ -1,6 +1,10 @@
 
 User-agent: *
 
+Allow: /
+
+Sitemap: https://lucia4568.github.io/billie-eilish/sitemap.xml
+
 
 Disallow: /css/
 
@@ -10,5 +14,3 @@ Disallow: /js/
 
 Disallow: /images/
 
-
-Sitemap: https://Lucia4568.github.io/billie-eilish/sitemap.xml
